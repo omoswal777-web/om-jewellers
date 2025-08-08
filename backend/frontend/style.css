@@ -1,0 +1,141 @@
+/* General Styles */
+h1, h2, h4,p {
+  color: #bfa980;
+}
+
+.navbar-brand {
+  font-weight: bold;
+}
+
+footer {
+  background-color: #111;
+}
+
+/* Hero Section - Front Page */
+.hero {
+  height: 90vh;
+  background: url('assets/banner.jpg') no-repeat center center/cover;
+  color: #bfa980;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+/* Cards Common Styles */
+.card img {
+  max-height: 200px;
+  object-fit: contain;
+}
+
+.card-title {
+  font-size: 1.1rem;
+  color: #bfa980;
+  font-weight: bold;
+}
+
+.card {
+  border: none;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+/* Corner Logo (Watermark style) */
+.corner-logo {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 80px;
+  height: auto;
+  opacity: 0.6;
+  z-index: 1000;
+  pointer-events: none;
+}
+
+/* Jewellery Page Background */
+.jewellery-bg {
+  background: url('assets/jewellery.jpg') no-repeat center center fixed;
+  background-size: cover;
+  min-height: 100vh;
+  padding-top: 70px;
+}
+
+.bg-overlay {
+  background-color: rgba(255, 255, 255, 0.94);
+  padding: 2rem 0;
+  color: #333;
+}
+
+.bg-overlay h2,
+.bg-overlay .card-title,
+.bg-overlay a {
+  color: #bfa980;
+}
+
+.bg-overlay a:hover {
+  color: #8c6d2f;
+  text-decoration: underline;
+}
+
+/* Top-Right Navigation */
+.top-right-nav {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 9999;
+  display: flex;
+  gap: 15px;
+  background-color: rgba(255, 255, 255, 0.95);
+  padding: 10px 25px;
+  border-radius: 30px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.top-right-nav a {
+  text-decoration: none;
+  color: #bfa980;
+  font-weight: 600;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+.top-right-nav a:hover {
+  color: #8c6d2f;
+}
+
+/* Contact Section */
+.contact-section {
+  background: linear-gradient(135deg, #f9fafb, #e0e7ff);
+  min-height: 80vh;
+}
+
+.contact-info p {
+  font-size: 1.1rem;
+  color: #444;
+}
+
+.contact-info a:hover {
+  color: #0d6efd; 
+  text-decoration: underline;
+}
+
+.contact-form .form-control:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 8px rgba(13, 110, 253, 0.3);
+}
+
+.btn-primary {
+  background-color: #0d6b6b;
+  border: none;
+  color: #fff;
+  transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #0a5454;
+}
